@@ -1,0 +1,8 @@
+{
+  "name": "wiggums",
+  "version": "0.1.0",
+  "description": "Multi-agent orchestration with Ralph loops - spawn a swarm of agents",
+  "author": "gcosentino",
+  "skills": ["wiggums"],
+  "homepage": "https://github.com/gcosentino/wiggums"
+}

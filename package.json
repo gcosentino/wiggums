@@ -1,0 +1,43 @@
+{
+  "name": "wiggums",
+  "version": "0.1.0",
+  "description": "Multi-agent orchestration with Ralph loops - a Claude Code plugin",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "wiggums": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "multi-agent",
+    "orchestration",
+    "ralph-wiggum",
+    "ai-coding"
+  ],
+  "author": "gcosentino",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "blessed": "^0.1.81",
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "eventemitter3": "^5.0.1",
+    "ink": "^5.0.0",
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/blessed": "^0.1.25",
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.2.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.2.0"
+  }
+}
